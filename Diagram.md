@@ -1,3 +1,4 @@
+```mermaid
 flowchart LR
     
     subgraph PROXMOX [fa:fa-server Proxmox - Chester]
@@ -42,4 +43,4 @@ flowchart LR
             2x 8TB 3.5in SATA`"]
         NET[fa:fa-network-wired 2x 2.5Gbe Network]
     end
-
+```
